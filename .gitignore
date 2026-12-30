@@ -1,0 +1,9 @@
+# Local reference template (own Git repository, not part of Posterly)
+/Common-Template/
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/

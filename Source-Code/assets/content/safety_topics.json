@@ -1,0 +1,415 @@
+{
+  "schemaVersion": 1,
+  "topics": [
+    {
+      "id": "fire-evacuation",
+      "title": "Fire Evacuation",
+      "category": "Fire Safety",
+      "summary": "Know how to raise the alarm, leave safely and reach the assembly point when a fire starts.",
+      "icon": "fire",
+      "featured": true,
+      "overview": "Most fire deaths are caused by smoke, not flames. A clear evacuation plan buys time: raise the alarm early, leave by the nearest safe route, stay low under smoke and never go back inside for belongings.",
+      "preparationSteps": [
+        {
+          "title": "Know two ways out",
+          "detail": "Learn two exits from every room you use and agree on an outdoor assembly point with everyone in the building."
+        },
+        {
+          "title": "Keep escape routes clear",
+          "detail": "Never block corridors, stairwells or fire exits with boxes, furniture or parked vehicles."
+        },
+        {
+          "title": "Test smoke alarms",
+          "detail": "Test smoke alarms every month and replace batteries as recommended by the manufacturer."
+        },
+        {
+          "title": "Practise the plan",
+          "detail": "Run a family or workplace drill at least twice a year, including one at night."
+        }
+      ],
+      "responseSteps": [
+        {
+          "title": "Raise the alarm",
+          "detail": "Shout \"Fire!\", activate the nearest manual alarm and call the fire service (101 in India, or your local emergency number)."
+        },
+        {
+          "title": "Leave immediately",
+          "detail": "Evacuate using the stairs, never lifts. Stay low under smoke and close doors behind you if it is safe."
+        },
+        {
+          "title": "Do not collect belongings",
+          "detail": "Leave bags, phones and valuables behind. Every second matters."
+        },
+        {
+          "title": "Go to the assembly point",
+          "detail": "Report to the agreed meeting place and tell the warden or incident commander if anyone is missing."
+        },
+        {
+          "title": "Never re-enter",
+          "detail": "Wait for the fire service to declare the building safe before returning."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Kitchen oil fire",
+          "description": "Turn off the heat if it is safe, cover the pan with a lid and never pour water on burning oil. Leave the building and call the fire service if the fire spreads."
+        },
+        {
+          "title": "Smoke in the stairwell",
+          "description": "If your usual exit is filled with smoke, use your second exit. If you are trapped, seal the door with towels, call emergency services and signal from a window."
+        }
+      ],
+      "quickReference": [
+        "Raise the alarm and call the fire service.",
+        "Use stairs, never lifts.",
+        "Stay low under smoke.",
+        "Leave belongings and go to the assembly point.",
+        "Never re-enter until it is declared safe."
+      ]
+    },
+    {
+      "id": "severe-weather",
+      "title": "Severe Weather",
+      "category": "Severe Weather",
+      "summary": "Prepare for thunderstorms, cyclones and floods with early alerts, safe shelter and a ready emergency kit.",
+      "icon": "storm",
+      "featured": true,
+      "overview": "Severe weather can escalate quickly. Stay informed, shelter early and keep essentials ready so you can cope if power, water or transport are disrupted.",
+      "preparationSteps": [
+        {
+          "title": "Track official alerts",
+          "detail": "Follow your national weather service and local disaster authority warnings on radio, TV or trusted apps."
+        },
+        {
+          "title": "Pack an emergency kit",
+          "detail": "Keep water, dry food, a torch, spare batteries, a power bank, medicines, first aid supplies and copies of documents in a waterproof bag."
+        },
+        {
+          "title": "Secure your home",
+          "detail": "Clear drains, secure loose roof sheets and outdoor items, and identify the strongest room or nearest designated shelter."
+        },
+        {
+          "title": "Plan for power and water cuts",
+          "detail": "Charge devices early, keep some cash and fill clean drinking water containers."
+        }
+      ],
+      "responseSteps": [
+        {
+          "title": "Shelter early",
+          "detail": "When thunder is heard, move indoors immediately. Avoid open ground, tall trees, metal structures and water bodies."
+        },
+        {
+          "title": "Stay away from windows",
+          "detail": "Move to an interior room on the lowest safe floor. If flooding is expected, move to higher ground."
+        },
+        {
+          "title": "Avoid electrical and water hazards",
+          "detail": "Do not touch electrical equipment with wet hands and never walk or drive through floodwater."
+        },
+        {
+          "title": "Follow official instructions",
+          "detail": "Evacuate only when authorities advise it, and take your emergency kit with you."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Lightning nearby",
+          "description": "If you can hear thunder, you are close enough to be struck. Wait 30 minutes after the last thunder before going outside."
+        },
+        {
+          "title": "Flooded road",
+          "description": "Water can hide strong currents and damaged roads. Turn around and choose a safer route."
+        }
+      ],
+      "quickReference": [
+        "Follow official weather warnings.",
+        "Shelter indoors as soon as thunder starts.",
+        "Keep an emergency kit ready.",
+        "Stay out of floodwater.",
+        "Evacuate when authorities tell you to."
+      ]
+    },
+    {
+      "id": "first-aid-awareness",
+      "title": "First Aid Awareness",
+      "category": "First Aid",
+      "summary": "Learn the basic response steps for bleeding, burns, choking and unresponsiveness until help arrives.",
+      "icon": "first_aid",
+      "featured": true,
+      "overview": "Basic first aid can stop a small injury from becoming life-threatening. This guide covers the first actions to take while professional help is on the way. Hands-on training with a certified instructor is still strongly recommended.",
+      "preparationSteps": [
+        {
+          "title": "Keep a stocked first aid kit",
+          "detail": "Include sterile gauze, bandages, adhesive tape, gloves, antiseptic, scissors, a burns dressing and a CPR face shield."
+        },
+        {
+          "title": "Know your emergency numbers",
+          "detail": "Save your local ambulance and emergency numbers, and know the nearest hospital."
+        },
+        {
+          "title": "Learn from a certified trainer",
+          "detail": "Take a recognised first aid or CPR course and refresh your skills regularly."
+        }
+      ],
+      "responseSteps": [
+        {
+          "title": "Check the scene is safe",
+          "detail": "Protect yourself and the injured person before you approach."
+        },
+        {
+          "title": "Check for response and breathing",
+          "detail": "Tap the shoulders and shout. If the person is unresponsive and not breathing normally, call emergency services and start CPR if you are trained."
+        },
+        {
+          "title": "Stop severe bleeding",
+          "detail": "Apply firm, direct pressure with a clean cloth or dressing. Do not remove soaked dressings; add more on top."
+        },
+        {
+          "title": "Cool burns with water",
+          "detail": "Cool a burn under cool running water for at least 20 minutes. Do not apply ice, butter or toothpaste."
+        },
+        {
+          "title": "Call emergency services",
+          "detail": "Call 108 or your local ambulance number and share the location, the person's age, their condition and what happened."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Choking adult",
+          "description": "Encourage coughing first. If the airway stays blocked, give up to five firm back blows, then up to five abdominal thrusts, and call emergency services if it continues."
+        },
+        {
+          "title": "Nosebleed",
+          "description": "Sit upright, lean slightly forward and pinch the soft part of the nose for 10 to 15 minutes without checking."
+        }
+      ],
+      "quickReference": [
+        "Check safety, response and breathing.",
+        "Call emergency services early.",
+        "Press firmly on bleeding wounds.",
+        "Cool burns under running water for at least 20 minutes.",
+        "Do not move a seriously injured person unless they are in danger."
+      ]
+    },
+    {
+      "id": "emergency-contacts",
+      "title": "Emergency Contacts",
+      "category": "Emergency Contacts",
+      "summary": "Save and share essential emergency numbers and personal details so they are available offline.",
+      "icon": "contact_phone",
+      "featured": false,
+      "overview": "In an emergency, people often forget numbers. Store key numbers in your phone and on a written card, and keep a shared emergency contact for children and older adults.",
+      "preparationSteps": [
+        {
+          "title": "Save local emergency numbers",
+          "detail": "Store police, fire, ambulance, disaster helpline and poison control numbers in your phone."
+        },
+        {
+          "title": "Write a contact card",
+          "detail": "Keep a paper card in your wallet or on the fridge with your emergency contact, blood group and allergies."
+        },
+        {
+          "title": "Agree on a meeting point",
+          "detail": "Choose a place and an out-of-area contact for your household to check in with."
+        },
+        {
+          "title": "Teach children what to say",
+          "detail": "Practise giving their name, address and what happened when calling for help."
+        }
+      ],
+      "responseSteps": [
+        {
+          "title": "Stay calm and speak clearly",
+          "detail": "State the emergency, exact location, number of people affected and your phone number."
+        },
+        {
+          "title": "Follow dispatcher instructions",
+          "detail": "Answer questions and do not hang up until the operator tells you to."
+        },
+        {
+          "title": "Send someone to guide help",
+          "detail": "If it is safe, send a person to the entrance or main road to guide responders."
+        },
+        {
+          "title": "Keep lines free",
+          "detail": "After calling, keep your phone available for follow-up calls."
+        }
+      ],
+      "examples": [
+        {
+          "title": "India emergency numbers",
+          "description": "112 all-in-one emergency, 101 fire, 100 police, 108 ambulance, 1078 disaster management, 1098 child helpline, 1091 women helpline."
+        },
+        {
+          "title": "No network coverage",
+          "description": "Try moving to higher ground or near a window, use SMS if calls fail, and ask a bystander to call if possible."
+        }
+      ],
+      "quickReference": [
+        "112 - all-in-one emergency (India).",
+        "101 - fire service.",
+        "100 - police.",
+        "108 - ambulance.",
+        "1078 - disaster management."
+      ]
+    }
+  ],
+  "quizQuestions": [
+    {
+      "id": "q-fire-1",
+      "topicId": "fire-evacuation",
+      "prompt": "What should you do first when you discover a fire?",
+      "options": [
+        "Collect your valuables",
+        "Raise the alarm and call the fire service",
+        "Open all windows",
+        "Wait to see if it spreads"
+      ],
+      "correctIndex": 1,
+      "explanation": "Raising the alarm and calling the fire service early gives everyone time to escape and brings help quickly."
+    },
+    {
+      "id": "q-fire-2",
+      "topicId": "fire-evacuation",
+      "prompt": "During a building fire, which route should you use to leave?",
+      "options": [
+        "The lift",
+        "The stairs",
+        "A window",
+        "The service lift"
+      ],
+      "correctIndex": 1,
+      "explanation": "Lifts can stop working or open on a fire floor. Always use the stairs."
+    },
+    {
+      "id": "q-fire-3",
+      "topicId": "fire-evacuation",
+      "prompt": "How should you move through smoke?",
+      "options": [
+        "Stand tall and run",
+        "Stay low and crawl",
+        "Hold your breath and sprint",
+        "Walk upright slowly"
+      ],
+      "correctIndex": 1,
+      "explanation": "Smoke rises, so cleaner air is closer to the floor. Stay low and keep your head down."
+    },
+    {
+      "id": "q-fire-4",
+      "topicId": "fire-evacuation",
+      "prompt": "What should you never do after evacuating a burning building?",
+      "options": [
+        "Go back inside for belongings",
+        "Call the fire service",
+        "Go to the assembly point",
+        "Tell the warden if someone is missing"
+      ],
+      "correctIndex": 0,
+      "explanation": "Never re-enter a burning building. Wait until the fire service says it is safe."
+    },
+    {
+      "id": "q-weather-1",
+      "topicId": "severe-weather",
+      "prompt": "When should you move indoors during a thunderstorm?",
+      "options": [
+        "After seeing lightning",
+        "As soon as you hear thunder",
+        "Only if it starts raining",
+        "Never"
+      ],
+      "correctIndex": 1,
+      "explanation": "If you can hear thunder, lightning is close enough to strike. Move indoors right away."
+    },
+    {
+      "id": "q-weather-2",
+      "topicId": "severe-weather",
+      "prompt": "Which of these belongs in an emergency kit?",
+      "options": [
+        "Extra shoes",
+        "A torch with spare batteries",
+        "Board games",
+        "House plants"
+      ],
+      "correctIndex": 1,
+      "explanation": "A torch and spare batteries are essentials when the power goes out."
+    },
+    {
+      "id": "q-weather-3",
+      "topicId": "severe-weather",
+      "prompt": "You see a flooded road ahead. What should you do?",
+      "options": [
+        "Drive through slowly",
+        "Walk through to test the depth",
+        "Turn around and find another route",
+        "Wait in the middle of the road"
+      ],
+      "correctIndex": 2,
+      "explanation": "Floodwater can hide strong currents and damaged roads. Turn around and choose a safer route."
+    },
+    {
+      "id": "q-firstaid-1",
+      "topicId": "first-aid-awareness",
+      "prompt": "What is the first step before helping an injured person?",
+      "options": [
+        "Start CPR immediately",
+        "Check that the scene is safe",
+        "Move them to a chair",
+        "Give them water"
+      ],
+      "correctIndex": 1,
+      "explanation": "Always check that the scene is safe first, so you do not become another casualty."
+    },
+    {
+      "id": "q-firstaid-2",
+      "topicId": "first-aid-awareness",
+      "prompt": "How long should a burn be cooled under running water?",
+      "options": [
+        "1 minute",
+        "5 minutes",
+        "At least 20 minutes",
+        "Do not cool it"
+      ],
+      "correctIndex": 2,
+      "explanation": "Cool the burn under cool running water for at least 20 minutes. Never apply ice or butter."
+    },
+    {
+      "id": "q-firstaid-3",
+      "topicId": "first-aid-awareness",
+      "prompt": "How do you treat severe bleeding?",
+      "options": [
+        "Apply direct pressure with a clean cloth",
+        "Wash with hot water",
+        "Wait for it to stop",
+        "Apply ice only"
+      ],
+      "correctIndex": 0,
+      "explanation": "Press firmly and directly on the wound with a clean cloth or dressing, then call for help."
+    },
+    {
+      "id": "q-contacts-1",
+      "topicId": "emergency-contacts",
+      "prompt": "Which number is India's all-in-one emergency helpline?",
+      "options": [
+        "100",
+        "101",
+        "108",
+        "112"
+      ],
+      "correctIndex": 3,
+      "explanation": "112 is India's all-in-one emergency number for police, fire and ambulance services."
+    },
+    {
+      "id": "q-contacts-2",
+      "topicId": "emergency-contacts",
+      "prompt": "What should you tell the dispatcher first?",
+      "options": [
+        "Your favourite colour",
+        "Your exact location and the emergency",
+        "Your shoe size",
+        "Ask them to guess"
+      ],
+      "correctIndex": 1,
+      "explanation": "Give the exact location and the nature of the emergency first so help can be sent quickly."
+    }
+  ]
+}
